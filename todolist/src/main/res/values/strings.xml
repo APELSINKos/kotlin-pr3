@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">TodoList</string>
+    <string name="back_button">Назад</string>
+    <string name="status_completed">Выполнено</string>
+    <string name="status_not_completed">Не выполнено</string>
+    <string name="todo_not_found">Задача не найдена</string>
+    <string name="load_error">Не удалось загрузить список задач</string>
+</resources>
